@@ -82,7 +82,7 @@ export const Route = createRootRouteWithContext<{ queryClient: QueryClient }>()(
       {
         name: "keywords",
         content:
-          "Fathan Maulana, Software Engineer, Web Developer, Full Stack Engineer, React, TypeScript, TanStack, Indonesia, Bondowoso, Portfolio",
+          "Fathan Maulana, Software Engineer, Web Developer, Full Stack Engineer, React, TypeScript, TanStack, Indonesia, Surabaya, Portfolio",
       },
       { name: "author", content: "Fathan Maulana" },
       { name: "robots", content: "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1" },

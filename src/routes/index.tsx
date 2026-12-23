@@ -38,7 +38,7 @@ const jsonLd = {
       ],
       "address": {
         "@type": "PostalAddress",
-        "addressLocality": "Bondowoso",
+        "addressLocality": "Surabaya",
         "addressCountry": "Indonesia"
       },
       "knowsAbout": [
@@ -140,7 +140,7 @@ function Index() {
         {/* Hero */}
         <section className="py-24 sm:py-36">
           <p className="text-xs font-semibold uppercase tracking-[0.28em] text-muted-foreground">
-            Software Engineer · Bondowoso
+            Software Engineer · Surabaya, East Java
           </p>
           <h1 className="mt-8 max-w-3xl text-5xl leading-[0.95] tracking-[-0.03em] sm:text-7xl">
             <span className="font-semibold">Fathan Maulana</span>
@@ -158,8 +158,7 @@ function Index() {
             </a>
             <a
               href="/CV.pdf"
-              target="_blank"
-              rel="noreferrer"
+              download="Fathan Maulana CV.pdf"
               className="inline-flex items-center gap-2 rounded-full border border-foreground/25 px-6 py-3 text-sm font-semibold transition-colors hover:bg-secondary"
             >
               Download CV <Download className="size-4" />

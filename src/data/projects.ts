@@ -2,6 +2,7 @@ import project1 from "@/assets/Projects/enewsindo.webp";
 import project2 from "@/assets/Projects/BRP.webp";
 import project3 from "@/assets/Projects/B2B.webp";
 import project4 from "@/assets/Projects/Dreampod.webp";
+import project5 from "@/assets/Projects/Areahub.webp";
 
 type Project = {
     title: string;
@@ -46,11 +47,21 @@ export const projects: Project[] = [
     {
         title: "Dreampod",
         description:
-            "A centralized booking management platform designed to streamline Dreampod’s reservation, front-desk, and pod management operations.",
+            "A centralized booking management platform designed to streamline Dreampod`s reservation, front-desk, and pod management operations.",
         stack: ["Laravel", "Go", "NextJS", "TailwindCSS"],
         image: project4,
         href: "https://dreampod.id",
         year: 2026,
         month: 7,
+    },
+    {
+        title: "Areahub",
+        description:
+            "Powering daily gym operations—from membership management and class bookings to personal training and online payments.",
+        stack: ["Laravel", "Filament"],
+        image: project5,
+        href: "https://play.google.com/store/apps/details?id=id.areahub.app&pcampaignid=web_share",
+        year: 2026,
+        month: 11,
     },
 ];
